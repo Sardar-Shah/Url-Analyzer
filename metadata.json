@@ -1,0 +1,6 @@
+{
+  "name": "PhishGuard: Phishing Detection System",
+  "description": "A comprehensive phishing website detection system featuring a live URL scanner, heuristic analysis, and a showcase of a Python-based ML detection model.",
+  "requestFramePermissions": [],
+  "majorCapabilities": []
+}
