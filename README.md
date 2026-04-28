@@ -96,8 +96,3 @@ Simulates backend pipeline for multiple URL checks
 
 ### ✅ Prerequisites
 - Node.js installed  
-
-### 📦 Installation
-
-```bash
-npm install
